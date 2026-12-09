@@ -13,7 +13,7 @@
 
 ## Books read starting December 1st 2026
 ### Non-Fiction
-
+1. <b>Starry Messenger</b> by Neil deGrasse Tyson (12-9-26) - This was more just snippets of wisdom or little blurbs that was written about topics that relate to life on this planet. He wrote a bit about the overview effect, racism, beauty, tribalism, veganism and some other topics. Some of the topics were more interesting than others but they all had little tidbits of wisdom which could and should be used to help us grow as a species and make us better humans. Of note and I will post the whole quote here: "We sow hatred of others fueled by what we think is true, or what we want to be true, without regard to what is true. Cultural and political factions battle for the souls of communities and of nations. We've lost all sight of what distinguishes facts from opinions. We're quick with acts of aggression and slow with acts of kindness."
 
 
 ### Fiction
@@ -22,10 +22,10 @@
 
 ### Currently Reading
 
-1. Starry Messenger by Neil deGrasse Tyson
+1. The Last days of the Romanovs by Helen Rappaport
 2. Star Wars: The High Republic - Cataclysm by Lydia Kang
 
 ### Current Book Completed Count as of 12/8/26
 
-Non-fiction - 0\
+Non-fiction - 1\
 Fiction - 1

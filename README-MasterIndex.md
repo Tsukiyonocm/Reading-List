@@ -75,6 +75,7 @@ With the fiction books I might try to do things slightly different, I tend to re
 <b>The Sixth Extinction</b> by Elizabeth Kolbert (9-04-21) \
 <b>Spillover</b> by David Quammen (11-6-21) \
 <b>The SS Dirlewanger Brigade: History of the Black Hunters</b> by Christian Ingrao (11-25-25) \
+<b>Starry Messenger</b> by Neil deGrasse Tyson (12-9-26) \
 <b>Temples, Tombs & Hieroglyphs</b> by Barbara Mertz (3-5-25) \
 <b>This Is Not Propaganda: Adventures in the War Against Reality</b> by Peter Pomerantsev (5-19-23) \
 <b>The True Believer</b> by Eric Hoffer (5-27-22) \
