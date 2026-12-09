@@ -25,7 +25,7 @@
 1. The Last days of the Romanovs by Helen Rappaport
 2. Star Wars: The High Republic - Cataclysm by Lydia Kang
 
-### Current Book Completed Count as of 12/8/26
+### Current Book Completed Count as of 12/9/26
 
 Non-fiction - 1\
 Fiction - 1
