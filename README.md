@@ -25,7 +25,7 @@
 1. Starry Messenger by Neil deGrasse Tyson
 2. Star Wars: The High Republic - Cataclysm by Lydia Kang
 
-### Current Book Completed Count as of 11/17/26
+### Current Book Completed Count as of 12/8/26
 
 Non-fiction - 0\
 Fiction - 1
