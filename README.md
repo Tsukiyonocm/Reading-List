@@ -20,13 +20,15 @@
 ### Fiction
 1. <b>Star Wars: Dawn of the Jedi - Into the Void</b> by Tim Lebbon (12-6-26) - This was a book that harken back to the old legends set of chronology of books now. This takes place several thousands of years prior to the events of the original movies and has nothing to do with any Skywalkers. For that matter, while Jedi play a part in this, they do not even have their standard lightsabers yet and its actually just a physical sword. The story takes place from the perspective of a sister who is looking for her long lost and thought dead brother. He is trying to awaken a technology from an even older race of beings which could possibly destroy the system that they call home. Overall I found it enjoyable. It was different reading about so much "caveman"ish versions of the Jedi. There was Sith living side by side and following the same force so it was all a bit disconcerting. I enjoyed it though even if it felt like a slightly different story then I was used to. 
 
+2. <b>Star Wars: the High Republic - Cataclysm</b> by Lydia Kang (12-20-26) - This sort of picked up where the previous story ended which has Axel Greylark in prison as well as the Battle of Jedha news being shared across the universe as the Republic has to now work on the repercussions of that. I really have enjoyed this series as a whole even if its hard to fully follow sometimes. There are a lot of Jedi in these stories and some, including in this book, get killed off at various times as well. The story picks up again on Dalna where the Path are continuing their schemes to cause trouble and the Leveler, which is the beast that seems to turn jedi to dust, plays a part here as well and gets filled out a bit more also. Overall a great story and I need to make sure I read the next book quicker as if I don't start reading these closer together I am going to have to get a refresher video of the story. 
+
 
 ### Currently Reading
 
 1. The Last days of the Romanovs by Helen Rappaport
-2. Star Wars: The High Republic - Cataclysm by Lydia Kang
+2. Fire is Orange by Scott Sigler
 
-### Current Book Completed Count as of 12/9/26
+### Current Book Completed Count as of 12/22/26
 
 Non-fiction - 1\
-Fiction - 1
+Fiction - 2
