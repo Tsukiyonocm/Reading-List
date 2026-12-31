@@ -108,6 +108,7 @@ With the fiction books I might try to do things slightly different, I tend to re
 <b>Do Robots Dream of Electric Sheep</b> by Philip K. Dick (6-9-20)\
 <b>Elder Race</b> by Adrian Tchaikovsky (4-17-22)\
 <b>Fearful Symmetries</b> by Various Authors (10-05-21)\
+<b>Fire is Orange</b> by Scott Sigler (12-30-26)\
 <b>The First Days</b> by Rhiannon Frater (11-4-21)\
 <b>Forgotten Realms: Spellfire</b> by Ed Greenwood (9-29-24)\
 <b>Foundation</b> by Issac Asimov (12-31-21)\

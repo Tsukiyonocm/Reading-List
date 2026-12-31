@@ -22,13 +22,15 @@
 
 2. <b>Star Wars: the High Republic - Cataclysm</b> by Lydia Kang (12-20-26) - This sort of picked up where the previous story ended which has Axel Greylark in prison as well as the Battle of Jedha news being shared across the universe as the Republic has to now work on the repercussions of that. I really have enjoyed this series as a whole even if its hard to fully follow sometimes. There are a lot of Jedi in these stories and some, including in this book, get killed off at various times as well. The story picks up again on Dalna where the Path are continuing their schemes to cause trouble and the Leveler, which is the beast that seems to turn jedi to dust, plays a part here as well and gets filled out a bit more also. Overall a great story and I need to make sure I read the next book quicker as if I don't start reading these closer together I am going to have to get a refresher video of the story. 
 
+3. <b>Fire is Orange</b> by Scott Sigler (12-30-26) - This was something that was on my to read list for many years but I kept holding off as I was hoping it would go on sale due to it just being a bunch of short stories. While the stories were ok I was overall disappointed with most of them, though the final story in it was quite good and I enjoyed it. So all around it was worth a read, especially given its a shorter book anyway. A couple of the stories did delve into his universe, more specifically the events that happen in his book Pandemic, which was fantastic. Overall, an average book by an author that I really really like his full length novels.
+
 
 ### Currently Reading
 
 1. The Last days of the Romanovs by Helen Rappaport
-2. Fire is Orange by Scott Sigler
+2. Dragons of Deceit by Margaret Weis
 
-### Current Book Completed Count as of 12/22/26
+### Current Book Completed Count as of 12/30/26
 
 Non-fiction - 1\
-Fiction - 2
+Fiction - 3
