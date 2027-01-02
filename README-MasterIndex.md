@@ -53,6 +53,7 @@ With the fiction books I might try to do things slightly different, I tend to re
 <b>Japan's Infamous Unit 731</b> by Hal Gold (12-16-22) \
 <b>The Killer Across the Table</b> by John Douglas and Mark Olshaker (2-19-21) \
 <b>Klaus Barbie: The Butcher of Lyons</b> by Tom Bower (5-17-21) \
+<b>The Last Days of the Romanovs<b> by Helen Rappaport (1-1-27) \
 <b>Lifespan</b> by David Sinclair (6-20-22) \
 <b>The March of Folly</b> by Barbara Tuchman (8-8-23) \
 <b>Mengele: Unmasking the Angel of Death</b> by David G. Marwell (12-24-24) \
